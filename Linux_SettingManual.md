@@ -13,3 +13,14 @@ netmask 255.255.255.0
 gateway 192.168.3.1  
 dns-nameservers 192.168.3.1  
 ```
+
+## CentOSのバージョン確認方法
+```
+cat /etc/redhat-release
+```
+
+## エラー：WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!
+このエラーはサーバのOSを入れ替えると発生するため以下のコマンドを実行することで改善できる。
+```
+ssh-keygen -R 133.130.111.121
+```
