@@ -9,9 +9,9 @@
 auto enp0s25  
 iface enp0s25 inet static  
 address 192.168.3.99  
-netmask 255.255.255.0  
-gateway 192.168.3.1  
-dns-nameservers 192.168.3.1  
+netmask 255.255.255.0
+gateway 192.168.3.1
+dns-nameservers 192.168.3.1
 ```
 
 ## CentOSのバージョン確認方法
@@ -23,4 +23,12 @@ cat /etc/redhat-release
 このエラーはサーバのOSを入れ替えると発生するため以下のコマンドを実行することで改善できる。
 ```
 ssh-keygen -R 133.130.111.121
+```
+
+## CentOS7のFireWallの設定(httpの追加)
+```
+sudo vim /etc/firewalld/zones/public.xml
+
+# 以下を追加
+<service name="http"/>
 ```
