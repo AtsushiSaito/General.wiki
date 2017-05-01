@@ -53,3 +53,36 @@ sudo blkid
 ```
 sudo blkid | grep -I sdb
 ```
+
+## ディスクドライブのベンチマーク
+### dbenchをインストール
+```
+sudo apt install dbench
+```
+### 増設HDDを測定する場合(2core)
+```
+dbench -D /mnt/WD_Data/ 2
+```
+### 内臓SSDの場合(2core)
+```
+dbench 2
+```
+
+## リモートサーバのマウント手順
+実際にやってみると速度が遅くて使えなかった(何か改善の余地があるのかな？)
+### FUSE for macOSとsshfsのインストール
+```
+https://osxfuse.github.io
+```
+### インストールされたか確認
+```
+sshfs —version
+```
+### 以下のコマンドを実行
+```
+sshfs -p ポート番号 ユーザ名@IPアドレス:リモートのフォルダ ローカルのマウントポイント -o IdentityFile=鍵ファイルのフルパス
+```
+### アンマウント方法
+```
+diskutil unmount ~/Mount/
+```
