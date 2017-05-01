@@ -47,5 +47,9 @@ systemctl stop サービス名
 
 ## ディスクのUUIDを確認
 ```
+sudo blkid
+```
+以下の場合はsdbのみの表示となる。
+```
 sudo blkid | grep -I sdb
 ```
