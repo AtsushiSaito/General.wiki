@@ -38,3 +38,9 @@ sudo vim /etc/firewalld/zones/public.xml
 systemctl enable サービス名
 systemctl disable サービス名
 ```
+
+#サービスの起動と停止
+```
+systemctl start サービス名
+systemctl stop サービス名
+```
