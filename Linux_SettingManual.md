@@ -39,8 +39,13 @@ systemctl enable サービス名
 systemctl disable サービス名
 ```
 
-#サービスの起動と停止
+## サービスの起動と停止
 ```
 systemctl start サービス名
 systemctl stop サービス名
+```
+
+## ディスクのUUIDを確認
+```
+sudo blkid | grep -I sdb
 ```
