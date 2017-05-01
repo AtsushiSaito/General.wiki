@@ -32,3 +32,9 @@ sudo vim /etc/firewalld/zones/public.xml
 # 以下を追加
 <service name="http"/>
 ```
+
+## サービスの自動起動と無効化
+```
+systemctl enable サービス名
+systemctl disable サービス名
+```
