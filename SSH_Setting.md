@@ -14,6 +14,10 @@ passwd ユーザー名
 ```
 gpasswd -a ユーザー名 wheel
 ```
+Ubuntuの場合はこっち？
+```
+gpasswd -a ユーザー名 sudo
+```
 ### 4.ログインできるか確認
 ```
 su ユーザー名
