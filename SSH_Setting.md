@@ -86,7 +86,7 @@ sudo vi /etc/ssh/sshd_config
 ```
 ### 16.RootからのSSH接続を無効化する
 ```
-PasswordAuthentication no
+PermitRootLogin no
 ```
 ### 17.パスワードログインを無効
 ```
